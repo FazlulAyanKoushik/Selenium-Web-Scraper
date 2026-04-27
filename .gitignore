@@ -9,3 +9,6 @@ wheels/
 # Virtual environments
 .venv
 .idea
+/.idea
+.env
+check_open_api_key.py
